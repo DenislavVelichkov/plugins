@@ -4,10 +4,6 @@
   "displayName": "dv8 Cursor Skills",
   "version": "1.0.0",
   "description": "Cursor plugin skills for Antigravity: thermo-nuclear code quality review and unslop.",
-  "skills": [
-    "./cursor-team-kit/skills/thermo-nuclear-code-quality-review",
-    "./pstack/skills/unslop"
-  ],
   "author": {
     "name": "Denislav Velichkov",
     "url": "https://github.com/DenislavVelichkov"
