@@ -1,0 +1,23 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "cursor-agy",
+  "displayName": "dv8 Cursor Skills",
+  "version": "1.0.0",
+  "description": "Cursor plugin skills for Antigravity: thermo-nuclear code quality review and unslop.",
+  "skills": [
+    "./cursor-team-kit/skills/thermo-nuclear-code-quality-review",
+    "./pstack/skills/unslop"
+  ],
+  "author": {
+    "name": "Denislav Velichkov",
+    "url": "https://github.com/DenislavVelichkov"
+  },
+  "homepage": "https://github.com/cursor/plugins",
+  "repository": "https://github.com/DenislavVelichkov/plugins",
+  "license": "MIT",
+  "keywords": [
+    "code-review",
+    "writing",
+    "skills"
+  ]
+}
