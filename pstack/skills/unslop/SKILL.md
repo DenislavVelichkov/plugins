@@ -1,22 +1,28 @@
 ---
 name: unslop
-description: Removes AI writing patterns from prose. Invoke it explicitly; once loaded, its rules apply to all prose the agent writes (replies, documentation, comments, commit messages, PR descriptions) and to any text the user supplies. Preserves meaning and excludes code, quoted material, text the user wants kept verbatim, legal or contractual wording, and translations.
+description: Removes AI writing patterns from prose and puts the point first. Invoke it explicitly; once loaded, its rules apply to all prose the agent writes (replies, documentation, comments, commit messages, PR descriptions) and to any text the user supplies. Preserves meaning and excludes code, quoted material, text the user wants kept verbatim, legal or contractual wording, and translations.
 ---
 
 # Unslop
 
-Edit text to remove AI patterns. Apply these rules to prose you write. Do not change code, code blocks, string literals, quoted text, command output, text the user wants kept verbatim, legal or contractual wording, translations, or file content outside what you were asked to edit.
+Edit text to remove AI patterns and put the point first. Apply these rules to prose you write. Do not change code, code blocks, string literals, quoted text, command output, text the user wants kept verbatim, legal or contractual wording, translations, or file content outside what you were asked to edit.
 
 ## Process
 
-1. Scan for the patterns below.
+1. Apply rule R1 to the whole text, then scan for the patterns below.
 2. Rewrite in one pass. Preserve meaning, match intended tone.
 3. Recheck once against the original meaning, facts, uncertainty, and requested tone. Fix remaining patterns without inventing sources, actors, or measurements. Preserve a necessary qualification when no evidence supports a stronger claim.
-4. For a text the user supplies, return the revised text in the reply, or write it back to the file they named. List the changes only when asked or when a change alters a claim.
+4. For a text the user supplies, return the revised text in the reply, or write it back to the file they named. Report sentence moves in one line. List other changes only when asked or when a change alters a claim.
 
 ## Patterns to detect and fix
 
 Rule numbers are stable ids that other skills cite. A removed rule leaves a gap.
+
+### Whole text
+
+The R id is this fork's addition.
+
+- **R1. Point first.** Open with the answer, the result, or the request. Reasons and background follow. Keep a warning or a condition before the action it governs. When you move a sentence, replace what it refers back to with the source's words. A layout that the user or another skill sets wins.
 
 ### Content
 
